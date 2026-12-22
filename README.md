@@ -1,4 +1,4 @@
-﻿# 🧠 LLMOps Platform Lab
+# 🧠 LLMOps Platform Lab
 
 Hands-on LLMOps learning lab for practicing LLM gateway, RAG pipeline, AI security concepts, and observability patterns.
 
