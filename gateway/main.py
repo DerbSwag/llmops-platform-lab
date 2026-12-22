@@ -5,11 +5,10 @@ from collections import defaultdict
 
 import httpx
 from fastapi import FastAPI, HTTPException, Request
-from prometheus_client import Counter, Histogram, Gauge, generate_latest
+from prometheus_client import Counter, Gauge, Histogram, generate_latest
 from pydantic import BaseModel
+from security import filter_pii, run_security_checks
 from starlette.responses import Response
-
-from security import run_security_checks, filter_pii
 
 # --- Config ---
 API_KEYS = set(os.getenv("GATEWAY_API_KEYS", "sk-demo-key-1").split(","))

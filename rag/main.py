@@ -4,12 +4,12 @@ import time
 from contextlib import asynccontextmanager
 
 import httpx
+import psycopg2
 from fastapi import FastAPI, HTTPException
+from pgvector.psycopg2 import register_vector
 from prometheus_client import Counter, Histogram, generate_latest
 from pydantic import BaseModel
 from sentence_transformers import SentenceTransformer
-import psycopg2
-from pgvector.psycopg2 import register_vector
 
 # --- Config ---
 PG_DSN = (
